@@ -1,0 +1,184 @@
+* {margin: 0;
+    box-sizing: border-box;}
+
+#menu
+ {
+    display: grid;
+    background-color: #fcd7d7;
+    height: 150px;
+    grid-template-columns: 1fr 80%;
+    justify-items: center;
+    align-items: center;
+ }
+
+ .pesq
+ {
+   margin-top: 20px;
+   margin-left: 700px;
+ }
+
+ .linha {
+   text-align: center;
+ }
+
+ .linha a
+ {
+   color: black;
+   text-decoration: none;
+ }
+
+ #moca img
+ {
+   object-fit: cover;
+   object-position: top;
+ }
+
+ #principal {
+   background-color: #d3cccc;
+   height: 500px;
+}
+
+.QmSomos{
+   width: 700px;
+   height: 150px;
+   background-color: #D59898;
+   margin-left: 400px;
+   margin-top: 50px;
+   text-align: center;
+}
+
+.rodaPe{
+background-color: #d6a5a5;
+height: 150px;
+margin-top: 200px;
+}
+
+#principalProd
+{
+   display: flex;
+   flex-wrap: wrap;
+   width: 1100px;
+   height: 900px;
+   background-color: #e4a5a5;
+   margin-left: 250px;
+   margin-top: 50px;
+}
+.PerfumesProd
+{
+  width: 30%;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+
+
+#PrinProdutos{
+   width: 1000px;
+   height: 650px;
+   background-color: #e4a5a5;
+   margin-left: 250px;
+   margin-top: 200px;
+}
+
+
+.Perfumes
+{
+  position: absolute;
+  margin-top: 50px;
+  margin-left: 50px;
+}
+
+.TextPerfumes
+{
+  position: absolute;
+  margin-top: 80px;
+  margin-left: 500px;
+}
+
+
+
+
+#Contatooo
+{
+   width: 600px;
+   height: 300px;
+   background-color: #e4a5a5;
+   margin-left: 500px;
+   margin-top: 50px;
+}
+
+
+.CNome
+{
+  margin-top: 20px;
+  margin-left: 250px;
+}
+
+
+ .ContNome
+ {
+   margin-top: 20px;
+   margin-left: -25px;
+ }
+
+
+ .CEmail
+{
+  margin-top: 20px;
+  margin-left: 250px;
+}
+
+
+ .ContEmail
+ {
+   margin-top: 20px;
+   margin-left: -25px;
+ }
+
+
+ .CComunicar
+{
+  margin-top: 20px;
+  margin-left: 220px;
+}
+
+
+ .ContComunicar
+ {
+   margin-top: 20px;
+   margin-left: 7px;
+ }
+
+ #pedidosPrin
+ {
+  width: 1200px;
+   height: 1300px;
+   background-color: #e4a5a5;
+   margin-left: 200px;
+   margin-top: 200px;
+ }
+
+ .Pedidoimg
+ {
+  position: absolute;
+  display: grid;
+/*Não conseguia dar espaço das imagens, então perquisei como faz*/
+  gap: 20px;
+  margin-top: 25px;
+  margin-left: 25px;
+ }
+
+ .valor
+ {
+  position: absolute;
+  margin-top: 1200px;
+  margin-left: 900px;
+ }
+
+ .preco
+ {
+  color: black;
+  position: absolute;
+  margin-top: -17px;
+  margin-left: 2px;
+ }
